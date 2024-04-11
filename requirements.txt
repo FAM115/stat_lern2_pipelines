@@ -1,0 +1,8 @@
+scikit-learn
+matplotlib
+scipy
+numpy
+tensorflow
+pandas
+polars
+jupyter
