@@ -41,3 +41,7 @@ Ich habe für uns mehrere Datensätze vorbereitet. Alle gehören zu den "klassis
 ## Lernziel
 
 Wir wollen eine universelle Pipeline entwerfen, mit der wir in diesem und in allen zukünftigen Projekten unsere Daten vorverarbeiten können.
+
+## Leistungsüberprüfung
+
+In unserem Kursteil führt ihr ein Lernprotokoll, in dem ihr euren Lernfortschritt kurz mitprotokolliert (z.B. als Jupyter Notebook). Neben dem, was wir im Kurs erarbeiten bekommt ihr von mir eine kleine Aufgabe, die ihr ebenfalls dort mitprotokolliert.
