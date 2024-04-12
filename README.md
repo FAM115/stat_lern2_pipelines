@@ -45,3 +45,7 @@ Wir wollen eine universelle Pipeline entwerfen, mit der wir in diesem und in all
 ## Leistungsüberprüfung
 
 In unserem Kursteil führt ihr ein Lernprotokoll, in dem ihr euren Lernfortschritt kurz mitprotokolliert (z.B. als Jupyter Notebook). Neben dem, was wir im Kurs erarbeiten bekommt ihr von mir eine kleine Aufgabe, die ihr ebenfalls dort mitprotokolliert.
+
+## Denksportaufgabe für Teil 2
+
+Wie kann unsere `FeatureUnion` erweitert werden, sodass wir unser `pipeline`-Objekt in eine größere Pipeline zusammen mit einem Estimator einbauen können.
