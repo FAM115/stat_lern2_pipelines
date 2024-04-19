@@ -3,6 +3,7 @@ from sklearn.preprocessing import MinMaxScaler, RobustScaler, OneHotEncoder, Lab
 from sklearn.impute import SimpleImputer
 from sklearn.tree import DecisionTreeClassifier
 
+from pandas import DataFrame
 
 class FeatureSelector:
 
@@ -14,9 +15,10 @@ class FeatureSelector:
 
     def transform(self, X, y=None):
 
+        assert isinstance(X, DataFrame), "X must be pandas.DataFrames"
+
         if self.select_number:
             return X.select_dtypes(include="number")
-
         return X.select_dtypes(exclude="number")
 
     def fit_transform(self, X, y=None):
@@ -37,7 +39,7 @@ categorical_pipeline = Pipeline(steps=[
     ("encoder", OneHotEncoder(sparse_output=False))
 ])
 
-pipeline = FeatureUnion(transformer_list=[
+full_pipeline = FeatureUnion(transformer_list=[
     ("num_branch", numeric_pipeline),
     ("cat_branch", categorical_pipeline)
 ])
