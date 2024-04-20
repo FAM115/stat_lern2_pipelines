@@ -18,8 +18,8 @@ class FeatureSelector:
         assert isinstance(X, DataFrame), "X must be pandas.DataFrames"
 
         if self.select_number:
-            return X.select_dtypes(include="number"), y
-        return X.select_dtypes(exclude="number"), y
+            return X.select_dtypes(include="number")
+        return X.select_dtypes(exclude="number")
 
     def fit_transform(self, X, y=None):
         self.fit(X, y)
